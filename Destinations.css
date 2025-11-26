@@ -1,0 +1,286 @@
+*{
+  font-family: Montserrat, sans-serif;
+}
+
+.compass-logo {
+  border-style: solid;
+  border-width: 5%; 
+  background-color: black;
+}
+
+.nav-bar{
+  border-style: solid #FFCC66;
+  border-width: 5%; 
+  background-color: #FFCC66;
+}
+
+.nav-bar img {
+  max-width: 100%;
+  height: auto; 
+}
+
+.nav-bar ul{
+  list-style-type: none;
+  margin: 0 30%; 
+  padding: 0; 
+  text-align: center; 
+}
+
+.nav-bar li{
+  display: inline; /* Keep inline for larger screens */
+  margin: 0 10px; /* Add some spacing between items */
+}
+
+.nav-bar li img{
+  padding: 5px;
+  max-width: 150px; /* Adjust image size */
+  height: auto;
+  vertical-align: middle; /* Align image with text */
+}
+
+.side-image {
+  display: flex;
+  flex-direction: row; /* Default to row for larger screens */
+  height: auto; /* Adjust height based on content */
+}
+
+.image-container {
+  flex: 1 1 40%;
+  height: auto; /* Adjust height based on content */
+  overflow: hidden;
+}
+
+.airplane-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.text-content {
+  flex: 1 1 60%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.welcome-content {
+  margin-top: 0%;
+  padding: 3%;
+  background-color: rgba(255, 204, 102, 0.15);
+  border-radius: 3%;
+}
+.welcome-content h3 {
+  color: #333333;
+  font-weight: 500;
+}
+
+.compass-logo .logo-link {
+  padding: 2%;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 18%;
+}
+
+.compass-logo h1 {
+  font-size: 45px;
+  margin: 0;
+  color: white;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 360px;
+  min-width: auto; /* Allow card to shrink on smaller screens */
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  animation: float 6s ease-in-out infinite;
+}
+
+.card:hover {
+  transform: translateY(-10px) rotateY(5deg);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+  height: 160px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 24px;
+}
+
+.card-title {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.card-tag {
+  font-size: 12px;
+  color: black;
+  background-color: #FFCC66;
+  padding: 4px 10px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.card-tag:hover {
+  background-color: #FFCC66;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.card-button img {
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.card-button:hover img {
+  transform: scale(1.05);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.card-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.card-button img {
+  display: block;
+  margin: 0;
+  transition: transform 0.3s ease;
+}
+
+.card-button:hover img {
+  transform: scale(1.05);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Default to single column for mobile */
+  gap: 24px;
+  padding: 24px;
+}
+
+@media (min-width: 600px) {
+  .nav-bar ul{
+    margin: 0 auto; 
+    text-align: left; 
+  }
+  .nav-bar li{
+    display: inline-block; 
+    margin: 0 15px;
+  }
+  .side-image {
+    flex-direction: row; 
+    height: 100vh; 
+  }
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* For larger desktops (e.g., 1200px and up) */
+@media (min-width: 1200px) {
+  .nav-bar ul{
+    margin: 0 30%; /* Restore larger margin for wider screens if needed */
+  }
+}
+
+/* --- Specific Adjustments --- */
+
+/* Adjust the side-image layout for smaller screens */
+@media (max-width: 768px) {
+  .side-image {
+    flex-direction: column; /* Stack image and text vertically */
+    height: auto; /* Adjust height based on content */
+  }
+  .image-container {
+    flex: 0 0 auto; /* Don't grow or shrink, auto width */
+    width: 100%;
+    height: auto;
+  }
+  .text-content {
+    flex: 0 0 auto; /* Don't grow or shrink, auto width */
+    width: 100%;
+  }
+}
+
+/* Adjust compass logo for smaller screens */
+@media (max-width: 500px) {
+  .compass-logo .logo-link {
+    flex-direction: column; /* Stack logo and text */
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+  .compass-logo h1 {
+    font-size: 30px;
+  }
+}
+
+/* Adjust navigation bar for very small screens */
+@media (max-width: 400px) {
+  .nav-bar ul {
+    margin: 0 10px; /* Reduce margin */
+  }
+  .nav-bar li {
+    margin: 5px 0; /* Stack list items */
+    display: block;
+  }
+}

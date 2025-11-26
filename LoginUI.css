@@ -1,0 +1,133 @@
+
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+        font-family: 'Montserrat', sans-serif;
+        background-color: rgb(255, 255, 255);
+        color: #333333;
+    }
+
+    body::before {
+        content: "";
+        background: url('Assets/images/loginbg.jpg') no-repeat center center/cover;
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 100vw;
+        z-index: -1;
+        filter: blur(6px) brightness(0.85);
+    }
+
+    .container {
+        display: flex;
+        height: 100vh;
+        width: 100%;
+        justify-content: center;
+    }
+    .content-section {
+        width: 100%;
+        max-width: 800px;
+        padding: 20px;
+        overflow-y: auto;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        background-color: #FFFFFF;
+    }
+    .header-section {
+        padding: 15px;
+        margin: 0;
+        margin-bottom: 30px;
+        text-align: center;
+        color: #333333;
+    }
+    .compass-link {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        text-decoration: none;
+        color: inherit;
+        margin: 0;
+        padding: 0;
+        display: inline-block;
+    }
+    .compass-link:hover {
+        color: #993300;
+    }
+    .login-form-container {
+        margin-top: 20px;
+        padding: 30px;
+        background-color: #FFCC66;
+        border-radius: 5px;
+    }
+    .login-form-container h1 {
+        color: #993300;
+        font-weight: 500;
+        margin-bottom: 30px;
+    }
+    .form-group {
+        margin-bottom: 20px;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #333333;
+    }
+    .form-group input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+    .form-group input:focus {
+        outline: none;
+        border-color: #FFCC66;
+        box-shadow: 0 0 0 2px rgba(255, 204, 102, 0.25);
+    }
+    .submit-btn {
+        padding: 15px 20px;
+        background-color: #333333;
+        border: none;
+        color: #FFFFFF;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        letter-spacing: 1px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border-radius: 3px;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .submit-btn:hover {
+        background-color: #FFCC66;
+        color: #000000;
+    }
+    .register-link {
+        text-align: center;
+        margin-top: 20px;
+    }
+    .register-link a {
+        color: #993300;
+        text-decoration: none;
+    }
+    .register-link a:hover {
+        text-decoration: underline;
+    }
+    .error-message {
+        background-color: rgba(255, 0, 0, 0.1);
+        border-left: 3px solid #ff0000;
+        padding: 10px;
+        margin-bottom: 20px;
+        color: #ff0000;
+        display: none;
+    }
+    #registersubmit-btn{
+        visibility: hidden;
+    }

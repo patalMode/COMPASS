@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yosemite National Park</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+*{
+    font-family: Montserrat, sans serif;
+}
+body{
+    background-image: url("../Assets/images/yosemite_bg.png");
+    background-size: cover;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+li {
+  float: left;
+}
+
+/* From Uiverse.io by NorthFishHasNa */ 
+button {
+ display: inline-block;
+ border-radius: 4px;
+ background-color: black;
+ border: none;
+ color: #FFFFFF;
+ text-align: center;
+ font-size: 17px;
+ padding: 16px;
+ width: 130px;
+ transition: all 0.5s;
+ cursor: pointer;
+ margin: 5px;
+}
+
+button span {
+ cursor: pointer;
+ display: inline-block;
+ position: relative;
+ transition: 0.5s;
+}
+
+button span:after {
+ content: '»';
+ position: absolute;
+ opacity: 0;
+ top: 0;
+ right: -15px;
+ transition: 0.5s;
+}
+
+button:hover span {
+ padding-right: 15px;
+}
+
+button:hover span:after {
+ opacity: 1;
+ right: 0;
+}
+
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+
+h1{
+    text-align: center;
+    color: black;
+}
+ .intro {
+            display: flex; /* Makes the children (h3 and img) flex items */
+            align-items: center; /* Vertically aligns items in the center */
+            gap: 20px; /* Adds space between the heading and the image */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; /* Limit container width for better readability */
+            margin: 50px auto; /* Center the container on the page */
+        }
+
+        .intro h3 {
+            margin: 0; 
+            text-align: justify;
+            color: #993300;
+            font-size: 17px;
+        }
+
+        .intro img {
+            max-width: 500px; /* Set a max-width for the image */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .intro {
+                flex-direction: column; /* Stack items vertically on small screens */
+                text-align: center; /* Center text when stacked */
+                gap: 10px; /* Reduce gap when stacked */
+            }
+            .intro h3 {
+                font-size: 20px;
+            }
+            .intro img {
+                max-width: 80px; /* Smaller image on small screens */
+            }
+        }
+
+         .map {
+            display: flex; /* Makes the children (h3 and img) flex items */
+            align-items: center; /* Vertically aligns items in the center */
+            gap: 20px; /* Adds space between the heading and the image */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; /* Limit container width for better readability */
+            margin: 50px auto; /* Center the container on the page */
+        }
+
+        .map h3 {
+            margin: 0; 
+            text-align: center;
+            color: #993300;
+            font-size: 30px;
+        }
+
+        .map img {
+            max-width: 500px; /* Set a max-width for the image */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .map {
+                flex-direction: column; /* Stack items vertically on small screens */
+                text-align: center; /* Center text when stacked */
+                gap: 10px; /* Reduce gap when stacked */
+            }
+            .map h3 {
+                font-size: 20px;
+            }
+            .map img {
+                max-width: 80px; /* Smaller image on small screens */
+            }
+        }
+
+         .tickets {
+            display: flex; /* Makes the children (h3 and img) flex items */
+            align-items: center; /* Vertically aligns items in the center */
+            gap: 20px; /* Adds space between the heading and the image */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; /* Limit container width for better readability */
+            margin: 50px auto; /* Center the container on the page */
+        }
+
+        .tickets h3 {
+            margin: 0; 
+            padding: 5%;
+            text-align: center;
+            color: #993300;
+            font-size: 30px;
+        }
+
+        .tickets img {
+            max-width: 500px; /* Set a max-width for the image */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .tickets {
+                flex-direction: column; /* Stack items vertically on small screens */
+                text-align: center; /* Center text when stacked */
+                gap: 10px; /* Reduce gap when stacked */
+            }
+            .tickets h3 {
+                font-size: 20px;
+            }
+            .tickets img {
+                max-width: 80px; /* Smaller image on small screens */
+            }
+        }
+
+</style>
+<body>
+    <nav>
+        <ul >
+            <button>
+            <span><a href="../CompassHome.php">Back</a></span>
+            </button>
+        </ul>
+    </nav>
+    <h1> Welcome to Yosemite National Park! </h1>
+    <div class="intro">
+    <img src="../Assets/images/yosemite.jpg" alt="Yosemite Mountains">
+    <h3> Yosemite National Park is in California’s Sierra Nevada mountains. It’s famed for its giant, ancient sequoia trees, and for Tunnel View, the iconic vista of towering Bridalveil Fall and the granite cliffs of El Capitan and Half Dome. 
+        In Yosemite Village are shops, restaurants, lodging,  the Yosemite Museum and the Ansel Adams Gallery, with prints of the photographer’s renowned black-and-white landscapes of the area</h3>
+    
+    </div>
+
+    <div class="map">
+        <h3> Map of Yosemite National Park</h3>
+        <img src="../Assets/images/yosemite_map.png" alt="Yosemite Map" srcset="">
+    </div>
+
+    <div class="tickets">
+        <h3> Admission Fee </h3>
+        <img src="../Assets/images/yosemite_price.png" alt="Admission Fee" srcset="">
+    </div>
+
+    
+</body>
+</html>

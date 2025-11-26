@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>California Surf Safari</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5dc;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: transparent;
+      padding: 1rem;
+      text-align: left;
+    }
+
+    button {
+      border-radius: 4px;
+      background-color: black;
+      border: none;
+      color: #FFFFFF;
+      font-size: 16px;
+      padding: 12px 20px;
+      transition: all 0.5s;
+      cursor: pointer;
+    }
+
+    button span {
+      display: inline-block;
+      position: relative;
+      transition: 0.5s;
+    }
+
+    button span:after {
+      content: '»';
+      position: absolute;
+      opacity: 0;
+      top: 0;
+      right: -15px;
+      transition: 0.5s;
+    }
+
+    button:hover span {
+      padding-right: 15px;
+    }
+
+    button:hover span:after {
+      opacity: 1;
+      right: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-top: 1rem;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      background-color: #fef0b3;
+      margin: 2rem auto;
+      padding: 1rem;
+      border-radius: 8px;
+      max-width: 900px;
+    }
+
+    .section div {
+      flex: 1 1 300px;
+      color: #993300;
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    .section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .sidebar {
+      max-width: 900px;
+      margin: 0 auto 2rem;
+      background-color: #87CEEB;
+      padding: 1rem;
+      border: 1px solid #993300;
+      border-radius: 8px;
+    }
+
+    .sidebar h3 {
+      margin-top: 0;
+      color: #993300;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <button><span><a href="CompassHome.htm" style="color: white; text-decoration: none;">Back</a></span></button>
+  </nav>
+
+  <h1>California Surf Safari</h1>
+
+  <div class="section">
+    <img src="Assets/images/surf.jpg" alt="Surfing Beach">
+    <div>
+      <p>Summertime in Southern California, what could be better? Whether you want big, fast waves or gentle rollers, beach breaks or point breaks, California has it all. Let us know what you're looking for and we'll take you there!</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div>
+      <p>You’ll stay at the centrally located Newport Bonita in Newport Beach. From there, you can reach Malibu, Trestles, Salt Creek, The Wedge, and secret spots along the coast. Or simply enjoy the local beach breaks outside your door.</p>
+    </div>
+    <img src="Assets/images/newport.jpg" alt="Newport Beach Hotel">
+  </div>
+
+  <div class="sidebar">
+    <h3>Other Things To Do:</h3>
+    <p>Take a look at our slideshow with snapshots of the area around your hotel. Discover great places to eat, drink, or just hang out.</p>
+  </div>
+</body>
+</html>

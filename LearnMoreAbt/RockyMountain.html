@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Rocky Mountains National Park</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+*{
+    font-family: Montserrat, sans serif;
+}
+body{
+    background-image: url("../Assets/images/rockymount_bg.jpg");
+    background-size: cover;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+li {
+  float: left;
+}
+
+/* From Uiverse.io by NorthFishHasNa */ 
+button {
+ display: inline-block;
+ border-radius: 4px;
+ background-color: black;
+ border: none;
+ color: #FFFFFF;
+ text-align: center;
+ font-size: 17px;
+ padding: 16px;
+ width: 130px;
+ transition: all 0.5s;
+ cursor: pointer;
+ margin: 5px;
+}
+
+button span {
+ cursor: pointer;
+ display: inline-block;
+ position: relative;
+ transition: 0.5s;
+}
+
+button span:after {
+ content: '»';
+ position: absolute;
+ opacity: 0;
+ top: 0;
+ right: -15px;
+ transition: 0.5s;
+}
+
+button:hover span {
+ padding-right: 15px;
+}
+
+button:hover span:after {
+ opacity: 1;
+ right: 0;
+}
+
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+
+h1{
+    text-align: center;
+    color: black;
+}
+ .intro {
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; 
+            margin: 50px auto; 
+        }
+
+        .intro h3 {
+            margin: 0; 
+            text-align: justify;
+            color: #993300;
+            font-size: 17px;
+        }
+
+        .intro img {
+            max-width: 500px; 
+            height: auto; 
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .intro {
+                flex-direction: column; 
+                text-align: center; 
+                gap: 10px; 
+            }
+            .intro h3 {
+                font-size: 20px;
+            }
+            .intro img {
+                max-width: 80px; 
+            }
+        }
+
+         .map {
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; 
+            margin: 50px auto; 
+        }
+
+        .map h3 {
+            margin: 0; 
+            text-align: center;
+            color: #993300;
+            font-size: 30px;
+        }
+
+        .map img {
+            max-width: 500px; 
+            height: auto; 
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .map {
+                flex-direction: column; 
+                text-align: center;
+                gap: 10px; 
+            }
+            .map h3 {
+                font-size: 20px;
+            }
+            .map img {
+                max-width: 80px; 
+            }
+        }
+
+         .tickets {
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #fef0b3;
+            border-radius: 8px;
+            max-width: 800px; 
+            margin: 50px auto; 
+        }
+
+        .tickets h3 {
+            margin: 0; 
+            padding: 5%;
+            text-align: center;
+            color: #993300;
+            font-size: 30px;
+        }
+
+        .tickets img {
+            max-width: 500px; 
+            height: auto; 
+            border-radius: 4px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .tickets {
+                flex-direction: column; 
+                text-align: center; 
+                gap: 10px; 
+            }
+            .tickets h3 {
+                font-size: 20px;
+            }
+            .tickets img {
+                max-width: 80px; 
+            }
+        }
+
+</style>
+<body>
+    <nav>
+        <ul >
+            <button>
+            <span><a href="../CompassHome.php">Back</a></span>
+            </button>
+        </ul>
+    </nav>
+    <h1> Welcome to Rocky Mountain National Park! </h1>
+    <div class="intro">
+    <img src="../Assets/images/rockymountain.jpg" alt="Rocky Mountains">
+    <h3> Rocky Mountain National Park in northern Colorado spans the Continental Divide and encompasses protected mountains, forests and alpine tundra. 
+         It's known for the Trail Ridge Road and the Old Fall River Road, drives that pass aspen trees and rivers. The Keyhole Route, a climb crossing vertical rock faces, leads up Longs Peak, the park’s tallest mountain. 
+         A trail surrounding Bear Lake offers views of the peaks.</h3>
+    
+    </div>
+
+    <div class="map">
+        <h3> Map of Rocky Mountain National Park</h3>
+        <img src="../Assets/images/rockymount_map.png" alt="Rocky Mountains Map" srcset="">
+    </div>
+
+    <div class="tickets">
+        <h3> Admission Fee </h3>
+        <img src="../Assets/images/rockymount_fee.png" alt="Admission Fee" srcset="">
+    </div>
+
+    
+</body>
+</html>
